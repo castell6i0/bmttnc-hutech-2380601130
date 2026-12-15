@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>452</width><height>337</height></rect></property>
+  <property name="windowTitle"><string>Digital Signature</string></property>
+  <widget class="QWidget" name="centralwidget">
+    <widget class="QLabel" name="label">
+     <property name="geometry"><rect><x>0</x><y>10</y><width>452</width><height>30</height></rect></property>
+     <property name="font"><font><pointsize>14</pointsize><weight>75</weight><bold>true</bold></font></property>
+     <property name="alignment"><set>Qt::AlignCenter</set></property>
+     <property name="text"><string>DIGITAL SIGNATURE</string></property>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry"><rect><x>20</x><y>55</y><width>90</width><height>25</height></rect></property>
+     <property name="text"><string>Algorithm:</string></property>
+    </widget>
+    <widget class="QComboBox" name="cb_algo">
+     <property name="geometry"><rect><x>110</x><y>55</y><width>180</width><height>25</height></rect></property>
+     <item><property name="text"><string>RSA</string></property></item>
+     <item><property name="text"><string>ECC</string></property></item>
+    </widget>
+    <widget class="QPushButton" name="btn_gen_keys">
+     <property name="geometry"><rect><x>310</x><y>55</y><width>120</width><height>25</height></rect></property>
+     <property name="text"><string>Generate Keys</string></property>
+    </widget>
+    <widget class="QLabel" name="label_3">
+     <property name="geometry"><rect><x>20</x><y>100</y><width>90</width><height>25</height></rect></property>
+     <property name="text"><string>Information:</string></property>
+    </widget>
+    <widget class="QTextEdit" name="txt_info">
+     <property name="geometry"><rect><x>110</x><y>100</y><width>320</width><height>70</height></rect></property>
+    </widget>
+    <widget class="QLabel" name="label_5">
+     <property name="geometry"><rect><x>20</x><y>185</y><width>90</width><height>25</height></rect></property>
+     <property name="text"><string>Signature:</string></property>
+    </widget>
+    <widget class="QTextEdit" name="txt_sign">
+     <property name="geometry"><rect><x>110</x><y>185</y><width>320</width><height>70</height></rect></property>
+    </widget>
+    <widget class="QPushButton" name="btn_sign">
+     <property name="geometry"><rect><x>110</x><y>270</y><width>100</width><height>30</height></rect></property>
+     <property name="text"><string>Sign</string></property>
+    </widget>
+    <widget class="QPushButton" name="btn_verify">
+     <property name="geometry"><rect><x>330</x><y>270</y><width>100</width><height>30</height></rect></property>
+     <property name="text"><string>Verify</string></property>
+    </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

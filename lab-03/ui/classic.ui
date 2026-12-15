@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>457</width><height>360</height></rect></property>
+  <property name="windowTitle"><string>Classic Ciphers</string></property>
+  <widget class="QWidget" name="centralwidget">
+    <widget class="QLabel" name="label">
+     <property name="geometry"><rect><x>0</x><y>10</y><width>457</width><height>30</height></rect></property>
+     <property name="font"><font><pointsize>14</pointsize><weight>75</weight><bold>true</bold></font></property>
+     <property name="alignment"><set>Qt::AlignCenter</set></property>
+     <property name="text"><string>CLASSIC CIPHERS</string></property>
+    </widget>
+    <widget class="QLabel" name="label_5">
+     <property name="geometry"><rect><x>20</x><y>55</y><width>90</width><height>25</height></rect></property>
+     <property name="text"><string>Cipher:</string></property>
+    </widget>
+    <widget class="QComboBox" name="cb_cipher">
+     <property name="geometry"><rect><x>110</x><y>55</y><width>320</width><height>25</height></rect></property>
+     <item><property name="text"><string>Vigenere</string></property></item>
+     <item><property name="text"><string>Rail Fence</string></property></item>
+     <item><property name="text"><string>Playfair</string></property></item>
+     <item><property name="text"><string>Transposition</string></property></item>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry"><rect><x>20</x><y>90</y><width>90</width><height>25</height></rect></property>
+     <property name="text"><string>Plain Text:</string></property>
+    </widget>
+    <widget class="QTextEdit" name="txt_plain_text">
+     <property name="geometry"><rect><x>110</x><y>90</y><width>320</width><height>70</height></rect></property>
+    </widget>
+    <widget class="QLabel" name="label_3">
+     <property name="geometry"><rect><x>20</x><y>175</y><width>90</width><height>25</height></rect></property>
+     <property name="text"><string>Key:</string></property>
+    </widget>
+    <widget class="QLineEdit" name="txt_key">
+     <property name="geometry"><rect><x>110</x><y>175</y><width>320</width><height>25</height></rect></property>
+    </widget>
+    <widget class="QLabel" name="label_4">
+     <property name="geometry"><rect><x>20</x><y>215</y><width>90</width><height>25</height></rect></property>
+     <property name="text"><string>CipherText:</string></property>
+    </widget>
+    <widget class="QTextEdit" name="txt_cipher_text">
+     <property name="geometry"><rect><x>110</x><y>215</y><width>320</width><height>70</height></rect></property>
+    </widget>
+    <widget class="QPushButton" name="btn_encrypt">
+     <property name="geometry"><rect><x>110</x><y>300</y><width>100</width><height>30</height></rect></property>
+     <property name="text"><string>Encrypt</string></property>
+    </widget>
+    <widget class="QPushButton" name="btn_decrypt">
+     <property name="geometry"><rect><x>330</x><y>300</y><width>100</width><height>30</height></rect></property>
+     <property name="text"><string>Decrypt</string></property>
+    </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
